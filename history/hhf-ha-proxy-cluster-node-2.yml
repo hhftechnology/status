@@ -1,7 +1,7 @@
 url: $HHF_HA_PROXY_CLUSTER_NODE_2
 status: up
 code: 200
-responseTime: 108
-lastUpdated: 2026-12-25T02:54:32.465Z
+responseTime: 330
+lastUpdated: 2026-12-26T02:46:29.800Z
 startTime: 2024-12-23T06:57:22.095Z
 generator: Upptime <https://github.com/upptime/upptime>
